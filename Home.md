@@ -18,4 +18,9 @@ not massive coding projects - even with Wordpress you end up having to do it occ
 Slippr is simple because it has limited capabilities. (I have another framework I use for complex stuff. It took years to develop, and is limited to the niche of "user interfaces for Postgresql"). 
 * Slippr is not for complex stuff - Ruby on Rails is not a bad idea, and it works - just not as quick and simple as Slippr!
 
-If you want a website today, and you have the content up your sleeve, you can build your site today using Slippr.
+If you want a website today, and you have the content up your sleeve, you can build your site today using Slippr. 
+I recommend managing your content with version control software. If you want a Content Management System, Slippr
+is not a CMS. 
+
+I expect developers to develop and test on their workstation before deploying on a server. It is much quicker, and
+users won't see your mistakes. Its easy with Linux, BSD or a Mac. I have no idea about Windows. 
