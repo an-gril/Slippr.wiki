@@ -1,1 +1,1 @@
-Slippr - use it to slap some sense into your web site!
+Slippr - Slap some sense into your web site!
